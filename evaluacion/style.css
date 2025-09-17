@@ -1,0 +1,169 @@
+
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+   
+}
+body{
+    background-color: hsl(30, 54%, 90%);
+}
+.Contenedor{
+    width: 700px;
+    background-color: hsl(0, 0%, 100%);
+    margin: 100px auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.contenedor_img{
+    padding: 35px;
+    width: 700px;
+    
+    
+}
+.imagen{
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.Texto_principal{
+    margin: 0px 35px;
+}
+h1{
+    font-size: 40px;
+    color: hsl(24, 5%, 18%);
+    font-weight: normal;
+    font-family: "Young Serif", serif;
+    
+}
+p{
+    font-size: 16px;
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+.Cont_Preparacion{
+    margin: 40px 35px;
+    background-color: hsl(330, 100%, 98%);
+    padding: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: "Outfit", sans-serif;
+
+}
+h3{
+    color: hsl(332, 51%, 32%);
+}
+.Lista_preparacion{
+    margin-left: 25px;
+    color: hsl(30, 10%, 34%);
+    
+}
+.Cont_ingredientes{  
+    margin: 0 35px;
+    padding-bottom: 20px;
+    color: hsl(14, 45%, 36%);
+}
+.Titulo_ing{
+    font-size: 28px;
+    font-weight: normal;
+    font-family: "Young Serif", serif;
+}
+.Lista_ingredientes{
+    margin-left: 25px;
+    font-family: "Outfit", sans-serif;
+}
+.Cont_hr{
+    padding: 0 35px;
+    
+}
+.Cont_instrucciones{
+
+    margin: 30px 35px;
+    color: hsl(14, 45%, 36%);
+    
+}
+.Lista_instrucciones{
+    margin-left: 20px;
+    font-family: "Outfit", sans-serif;
+}
+.texto_inst{
+    color: hsl(30, 10%, 34%);
+}
+.Titulo_inst{
+    font-size: 28px;
+    font-weight: normal;
+    font-family: "Young Serif", serif;
+}
+.Cont_nutricion{
+    margin: 40px 35px;
+    
+}
+.Cont_hr1{
+    padding: 20px 0;
+
+}
+.Titulo_nut{
+    font-size: 28px;
+    color: hsl(14, 45%, 36%);
+    font-weight: normal;
+    font-family: "Young Serif", serif;
+}
+.contenido_nut{
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+.nut_texto{
+    margin-left: 30px;
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+.nut_num{
+    margin-left: 230px;
+    font-weight: bold;
+    font-family: "Outfit", sans-serif;
+    color: hsl(14, 45%, 36%);
+    
+}
+.nut_num2{
+    margin-left: 245px;
+    font-weight: bold;
+    font-family: "Outfit", sans-serif;
+    color: hsl(14, 45%, 36%);
+} 
+.nut_num3{
+    margin-left: 255px;
+    font-weight: bold;
+    font-family: "Outfit", sans-serif;
+    color: hsl(14, 45%, 36%);
+}    
+
+/* # Front-end Style Guide
+
+## Colors
+
+- White: hsl(0, 0%, 100%)
+
+- Stone 100: hsl(30, 54%, 90%)
+- Stone 150: hsl(30, 18%, 87%)
+- Stone 600: hsl(30, 10%, 34%)
+- Stone 900: hsl(24, 5%, 18%)
+
+- Brown 800: hsl(14, 45%, 36%)
+
+- Rose 800: hsl(332, 51%, 32%)
+- Rose 50: hsl(330, 100%, 98%)
+
+## Typography
+
+### Body Copy
+
+- Font size (paragraph): 16px
+
+### Fonts
+
+- Family: [Young Serif](https://fonts.google.com/specimen/Young+Serif)
+- Weights: 400
+
+- Family: [Outfit](https://fonts.google.com/specimen/Outfit)
+- Weights: 400, 600, 700
+ */
